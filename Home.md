@@ -1,1 +1,2 @@
-Welcome to the afropython-site wiki!
+* [Instruções para rodar o projeto](https://github.com/AfroPython/afropython-site/wiki/Instru%C3%A7%C3%B5es-para-rodar-o-projeto)
+* [Conteúdo para o site](https://github.com/AfroPython/afropython-site/wiki/Conte%C3%BAdo-para-site)
