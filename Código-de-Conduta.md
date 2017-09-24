@@ -2,7 +2,7 @@ Oii! Que bom que você chegou até aqui.
 
 E já que veio, queremos te contar algumas coisas sobre nós.
 
-Este evento tem a intenção de ser algo acolhedor onde as pessoas se sintam confortáveis no ambiente. Por isso participantes, palestrantes, representantes de empresas e pessoas voluntárias do evento precisam concordar com este código de conduta. A equipe organizadora vai reforçar para que este código seja seguido durante todo o evento. Esperamos a cooperação de todas as partes para ajudar a garantir um ambiente seguro para qualquer pessoa.
+Este evento tem a intenção de ser acolhedor onde as pessoas se sintam confortáveis no ambiente. Por isso participantes, palestrantes, representantes de empresas e pessoas voluntárias do evento precisam concordar com este código de conduta. A equipe organizadora vai reforçar para que este código seja seguido durante todo o evento. Esperamos a cooperação de todas as partes para ajudar a garantir um ambiente seguro para qualquer pessoa.
 
 * O AfroPython é um evento que tem o propósito de oferecer uma vivência livre de assédio para todas as pessoas envolvidas, independente de identidade de gênero, sexo, orientação sexual, deficiência, aparência física, composição corporal, raça, classe social ou religião.
 * Nenhuma forma de assédio será tolerada.
